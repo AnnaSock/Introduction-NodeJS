@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Aly", "age": 22, "github": "https://github.com/the-customer" },
+  { "id": 2, "name": "Marie", "age": 25, "github": "https://github.com/marie123" },
+  { "id": 3, "name": "Ousmane", "age": 16, "github": "https://github.com/ousmane-dev" },
+  { "id": 4, "name": "Fatou", "age": 10, "github": "https://github.com/fatou42" },
+  { "id": 5, "name": "Ibrahima", "age": 27, "github": "https://github.com/ibrahima88" }
+]
